@@ -1,10 +1,4 @@
-# BÀI TẬP THỰC HÀNH: THIẾT KẾ MÀN HÌNH ĐÁNH GIÁ (RATING & FEEDBACK)
 
-* **Mã bài tập:** `HCM-KS26-CNTT2_IT103_Session01_Ex09`
-* **Sinh viên thực hiện:** Lê Gia Bảo
-* **Lớp:** HCM-KS26-CNTT2
-
----
 
 ## PHẦN 1: BẢNG PHÂN TÍCH 4 TÌNH HUỐNG KIỂM THỬ
 
@@ -19,32 +13,6 @@
 
 ## PHẦN 2: SƠ ĐỒ USER FLOW NGẮN (6 hình chữ nhật + 2 hình thoi = 8 khối)
 
-```text
-       [1. Mở màn hình Đánh giá đơn hàng]
-                       │
-                       ▼
-             ◆ 2. Đã quá 48 giờ? ◆
-               /               \
-          (Có / Quá hạn)    (Chưa quá 48h)
-             /                   \
-            ▼                     ▼
-[3. Báo hết hạn đánh giá]  [4. Chọn sao, lý do, nhận xét] ──(Bấm "Bỏ qua")──┐
-            │                     │                                          │
-            │                (Bấm "Gửi")                                     │
-            │                     ▼                                          │
-            │      ◆ 5. Từ 1–3 sao mà chưa chọn lý do? ◆                     │
-            │            /                       \                           │
-            │        (Có)                      (Không)                       │
-            │          /                           \                         │
-            │         ▼                             ▼                        │
-            │  [6. Hiện câu nhắc chọn lý do]  [7. Gửi đánh giá thành công]   │
-            │         │                             │                        │
-            │  (Quay lại bước 4)                    │                        │
-            │                                       │                        │
-            └──────────────────┬────────────────────┘                        │
-                               ▼                                             │
-                     [8. Về Trang chủ] ◄─────────────────────────────────────┘
-```
 
 *Ghi chú khi vẽ lên FigJam:*
 * Sử dụng đúng 8 khối: 2 hình thoi điều kiện (`Đã quá 48 giờ?` và `Từ 1–3 sao mà chưa chọn lý do?`) và 6 hình chữ nhật.
